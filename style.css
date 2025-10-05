@@ -1,0 +1,45 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f7f4;
+  color: #3f3c3a;
+}
+
+.nav-link {
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.nav-link.active {
+  color: #007A7A;
+  border-bottom-color: #007A7A;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+              0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-out;
+}
+
+.chart-container {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  height: 300px;
+  max-height: 400px;
+}
+
+@media (min-width: 768px) {
+  .chart-container {
+    height: 400px;
+  }
+}
